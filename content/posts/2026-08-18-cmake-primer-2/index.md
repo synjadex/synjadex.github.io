@@ -19,11 +19,7 @@ repost:
 ---
 
 第一篇CMake基础教程讲了如何用CMake构建生成单/多文件项目，这篇就继续讲最重要的一种情况——导入第三库。
-
-
-
 # 一、使用 `find_package`
-
 这种情况是第三库的作者已经提供了CMake的配置文件（<库名>Config.cmake` 或 `Find<库名>.cmake）
 
 ```cmake
